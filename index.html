@@ -1,6 +1,12 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <style>:root{--bg:#E1E5E2;--ink:#0D2433;--mute:#46596A;--dark:#0D2433;--on:#0D2433;--mid:#62AFCB;--mid-1:color-mix(in oklab, #62AFCB 62%, #F1F8FA);--or-1:#FFA471;--or-2:#FE7039;--or-3:#EC5325;--foe:#0C3350}
+[data-theme="garden"]{--bg:#FCE4DC;--ink:#46183A;--mute:#744560;--dark:#2E0517;--on:#2B0414;--mid:#6CC8B4;--mid-1:color-mix(in oklab, #6CC8B4 62%, #FFF4F1);--or-1:#FA58A2;--or-2:#F2188B;--or-3:#CB0068;--foe:#171F42}
+[data-theme="desert"]{--bg:#FFCB78;--ink:#4A1A2C;--mute:#6E3B3A;--dark:#4A1A2C;--on:#3B0F1F;--mid:#7ED3C0;--mid-1:color-mix(in oklab, #7ED3C0 62%, #FFF6E9);--or-1:#FD9156;--or-2:#FC5B2D;--or-3:#E2381C;--foe:#064155}
+[data-theme="abbey"]{--bg:#A3EEBB;--ink:#4A0F22;--mute:#6A3A3C;--dark:#3D0A1B;--on:#FFFDF0;--mid:#F2D050;--mid-1:color-mix(in oklab, #F2D050 62%, #FFFBE3);--or-1:#DC1F4E;--or-2:#CD0247;--or-3:#9F0034;--foe:#10163A}
+[data-theme="tower"]{--bg:#005044;--ink:#F6F0C4;--mute:#B4D3BC;--dark:#300F35;--on:#300F35;--mid:#A28ACD;--mid-1:color-mix(in oklab, #A28ACD 62%, #FBF4D6);--or-1:#FD9156;--or-2:#FC5B2D;--or-3:#E2381C;--foe:#371F55}</style>
+
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>SQUAD · Steven Stills</title>
@@ -16,15 +22,18 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="A SQUAD fight: orange liquid splashes off a horned general of the demon army." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="theme-color" content="#E1E5E2" />
-    <style>html{background:#e1e5e2}</style>
+    <script>
+      // the colours in the link, or the ones chosen last time, before the first paint
+      try { document.documentElement.dataset.theme = location.hash.split("+").slice(1).find((w) => w !== "two") ?? JSON.parse(localStorage.getItem("squad")).theme; } catch { /* the first theme */ }
+    </script>
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <script type="module" crossorigin src="/assets/index-Cq0UggiY.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-QQjdek_4.css">
+    <script type="module" crossorigin src="/assets/index-BB5aRZrk.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-x4vfGZ7o.css">
+    <meta name="theme-color" content="#E1E5E2">
   </head>
   <body>
     <a class="skip" href="#ladder">Skip to the fights</a>
@@ -49,6 +58,7 @@
         <h1 class="h1">SQUAD</h1>
         <p class="lede">Line up three to attack. Seven fights, from a duel to four armies against a demon army.</p>
         <div class="acts" id="acts"></div>
+        <div id="colours"></div>
       </section>
       <div class="panel demo" id="demo" inert></div>
       <section class="panel ladder" id="ladder" aria-labelledby="ladder-h" tabindex="-1">
